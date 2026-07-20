@@ -1,0 +1,11 @@
+[project]
+name = "audio-to-speech"
+version = "0.1.0"
+description = "Chunked MLX Audio transcription with MOSS-Transcribe-Diarize"
+requires-python = "==3.11.*"
+dependencies = [
+    "mlx-audio",
+]
+
+[tool.uv]
+package = false

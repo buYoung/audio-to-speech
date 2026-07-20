@@ -1,0 +1,6 @@
+{
+  "model": {
+    "source": "huggingface",
+    "id": "majentik/MOSS-Transcribe-Diarize-MLX-8bit"
+  }
+}
